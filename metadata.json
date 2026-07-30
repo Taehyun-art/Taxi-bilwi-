@@ -1,0 +1,6 @@
+{
+  "name": "Taxi Bilwi",
+  "description": "Calculadora de tarifas de taxi en tiempo real y rastreo de rutas por GPS en Bilwi (Puerto Cabezas, RACCN Nicaragua).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
